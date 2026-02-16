@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-**BitDevsYDE** is a community in Younde, Cameroon, for those interested in discussing and participating in the research and development of Bitcoin and related protocols and software.
+**BitDevsYDE** is a community in Yaoundé, Cameroon, for those interested in discussing and participating in the research and development of Bitcoin and related protocols and software.
 
 ### Socratic Seminars
 
